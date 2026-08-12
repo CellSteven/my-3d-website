@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UpdateInfo>
+    <!-- 最新版本号 (格式: 主版本.次版本.修订号) -->
+    <Version>1.0.5.11</Version>
+    <!-- 更新包的下载地址 -->
+    <DownloadUrl>https://your-server.com/updates/MyApp_v2.5.1.zip</DownloadUrl>
+    <!-- 更新包的 MD5 校验值，用于防篡改和完整性校验 -->
+    <FileMD5>A1B2C3D4E5F67890A1B2C3D4E5F67890</FileMD5>
+    <!-- 更新日志 (可选) -->
+    <ReleaseNotes>1. 修复了多IP时，只能选择首个IP的问题。</ReleaseNotes>
+</UpdateInfo>
